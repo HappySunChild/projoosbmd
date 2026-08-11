@@ -4,7 +4,7 @@ This page goes over the basics, and what you'll probably find yourself doing rep
 ## Submission Format
 First things first, to even get your content to load inside of the sandbox your content must be formatted in a specific way.
 
-Create a **Folder** and rename it to whatever you want to call your object. This acts as the container of your object, all of the code and models should be contained within it.
+Create a **Folder** and rename it to whatever you want to call your object. This folder acts as the container of your object, all of the code and models should be contained within it.
 
 ![example object folder in explorer view](example-folder-explorer.png)
 
@@ -37,4 +37,5 @@ Congratulations! You should now have your object up on the Creator Store and it 
 3. If everything has worked well you will see your object's name appear on the board. Congratulations! <br/>![board](board.png)
 
 You can now spawn your object by typing in it's name into the `[insert object]` textbox and pressing the `insert` button. You can also optionally add a [JSON](https://www.json.org/json-en.html) state to your object if needed.
+
 ![](insert-object.png)
