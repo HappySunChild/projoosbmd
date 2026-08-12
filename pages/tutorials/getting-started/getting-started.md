@@ -39,3 +39,6 @@ Congratulations! You should now have your object up on the Creator Store and it 
 You can now spawn your object by typing in it's name into the `[insert object]` textbox and pressing the `insert` button. You can also optionally add a [JSON](https://www.json.org/json-en.html) state to your object if needed.
 
 ![](insert-object.png)
+
+## Next
+If you want to learn more about the nature of submissions and objects, read about the [Windgate Object Model](../windgate-object-model/windgate-object-model.md)\!
